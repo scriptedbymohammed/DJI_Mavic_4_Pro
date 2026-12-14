@@ -85,6 +85,7 @@ a{
     border-bottom: 1px solid #7F22FE;
 }
 
+
 #home,#feadback{
     background-color: #ffffff;
 }
@@ -227,6 +228,10 @@ a{
 
 #home .home-txt .btn span{
     vertical-align: middle;
+}
+
+#features{
+    margin-top: 70px;
 }
 
 #features, #related-products {
