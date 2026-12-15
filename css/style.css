@@ -45,18 +45,19 @@ a{
     float: left;
 }
 
-#navbar .nav-txt .box{
+#navbar .nav-txt .box,#footer .footer-top .coloumns .col-1 .icon .box{
     float: left;
+    width: 40px;
+    height: 40px;
     background-color: #8E51FF;
-    color: #f1f1f1;
     padding: 5px;
     text-align: center;
     border-radius: 8px;
 }
 
-#navbar .nav-txt .box img{
-    width: 35px;
-    color: #ffffff;
+#navbar .nav-txt .box img,#footer .footer-top .coloumns .col-1 .icon .box img{
+    width: 30px;
+    
 }
 
 #navbar .nav-txt p{
@@ -720,4 +721,144 @@ a{
 #related-products  .btn-container .btn:hover{
     color: #fff;
     background-color: #7F22FE;
+}
+
+#footer{
+    background-color: #101828;
+    padding: 64px 0px 32px;
+}
+
+
+
+#footer .footer-top .coloumns .col-1{
+    float: left;
+    width: 31%;
+    margin: 0px 15px 48px;
+}
+
+#footer .footer-top .coloumns .col-2,
+#footer .footer-top .coloumns .col-3,
+#footer .footer-top .coloumns .col-4{
+    float: left;
+    width: 20%;
+    margin: 0px 15px 48px;
+}
+
+
+#footer .footer-top .coloumns .col-1 .icon span{
+    float: left;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    margin-left: 10px;
+}
+
+#footer .footer-top .coloumns .col-1 p{
+    margin: 30px 0;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+#footer .footer-top .coloumns .col-1 .links .box{
+    float: left;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: oklch(27.8% .033 256.848);
+    margin-right: 15px;
+    padding: 6px;
+    text-align: center;
+    transition: color 0.5s ease;
+}
+
+#footer .footer-top .coloumns .col-1 .links .box img{
+    width: 25px;
+    margin:  0 auto;
+}
+
+#footer .footer-top .coloumns .col-1 .links .box.facebook:hover{
+    background-color: #1877F2;
+
+}
+#footer .footer-top .coloumns .col-1 .links .box.twitter{
+    background-color: #1DA1F2;
+}
+#footer .footer-top .coloumns .col-1 .links .box.instagram{
+    background-color: #E4405F;
+}
+#footer .footer-top .coloumns .col-1 .links .box.youtube{
+    background-color: #FF0000;
+}
+
+#footer .footer-top .coloumns .col-2 .catogrie,
+#footer .footer-top .coloumns .col-3 .catogrie,
+#footer .footer-top .coloumns .col-4 .catogrie{
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 600;
+    
+}
+
+
+#footer .footer-top .coloumns .col-2 ul,
+#footer .footer-top .coloumns .col-3 ul,
+#footer .footer-top .coloumns .col-4 ul{
+    margin: 25px 0 0; 
+    list-style: none;
+}
+
+#footer .footer-top .coloumns .col-2 ul li,
+#footer .footer-top .coloumns .col-3 ul li,
+#footer .footer-top .coloumns .col-4 ul li{
+    color: #99a1af;
+    font-size: 17px;
+    font-weight: 400; 
+    margin-bottom: 15px;
+    transition: color 0.5s ease;
+}
+
+#footer .footer-top .coloumns .col-2 ul li:hover,
+#footer .footer-top .coloumns .col-3 ul li:hover,
+#footer .footer-top .coloumns .col-4 ul li:hover{
+    color: #fff;
+}
+
+
+#footer .footer-bottom{
+    border-top: 1.6px solid oklab(0.707 -0.00331825 -0.0217483 / 0.3);
+    padding: 50px 0;
+}
+
+
+#footer .footer-bottom p{
+    float: left;
+    font-size: 14px;
+    font-weight: 400;
+    color: #fff;
+}
+
+
+#footer .footer-bottom .payment-methods{
+    float: right;
+}
+#footer .footer-bottom .payment-methods .box{
+    float: left;
+    color: #fff;
+    background-color: #fff;
+    width: 105px;
+    height: 50px;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0px 24px 0px 0px;
+}
+
+#footer .footer-bottom .payment-methods .box img{
+    width: 100%;
+}
+#footer .footer-bottom .payment-methods .box img.masterCard{
+    width: 50px;
+    margin: 0 15px;
 }
