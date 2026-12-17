@@ -375,6 +375,7 @@ a{
     border: 1.6px solid oklch(0.872 0.01 258.338);
     font-weight: 600;
     transition: transform 0.5s ease, background-color 0.5s ease;
+    cursor: pointer;
 }
 
 
@@ -694,6 +695,7 @@ a{
     color: #fff;
     border-radius: 24px;
     transition: transform 0.5s ease;
+    cursor: pointer;
 }
 
 
@@ -713,6 +715,7 @@ a{
     border: 1px solid #7F22FE;
     padding: 16px 32px;
     transition: transform 0.5s ease,color 0.5s ease,background-color 0.5s ease;
+    cursor: pointer;
 }
 
 
@@ -767,7 +770,8 @@ a{
     margin-right: 15px;
     padding: 6px;
     text-align: center;
-    transition: color 0.5s ease;
+    transition: background-color 0.5s ease;
+    cursor: pointer;
 }
 
 #footer .footer-top .coloumns .col-1 .links .box img{
@@ -779,13 +783,13 @@ a{
     background-color: #1877F2;
 
 }
-#footer .footer-top .coloumns .col-1 .links .box.twitter{
+#footer .footer-top .coloumns .col-1 .links .box.twitter:hover{
     background-color: #1DA1F2;
 }
-#footer .footer-top .coloumns .col-1 .links .box.instagram{
+#footer .footer-top .coloumns .col-1 .links .box.instagram:hover{
     background-color: #E4405F;
 }
-#footer .footer-top .coloumns .col-1 .links .box.youtube{
+#footer .footer-top .coloumns .col-1 .links .box.youtube:hover{
     background-color: #FF0000;
 }
 
@@ -814,6 +818,7 @@ a{
     font-weight: 400; 
     margin-bottom: 15px;
     transition: color 0.5s ease;
+    cursor: pointer;
 }
 
 #footer .footer-top .coloumns .col-2 ul li:hover,
@@ -851,10 +856,12 @@ a{
     font-size: 16px;
     font-weight: 400;
     margin: 0px 24px 0px 0px;
+    cursor: pointer;
 }
 
 #footer .footer-bottom .payment-methods .box img{
     width: 100%;
+    transition: transform 0.3s ease;
 }
 #footer .footer-bottom .payment-methods .box img.masterCard{
     width: 50px;
