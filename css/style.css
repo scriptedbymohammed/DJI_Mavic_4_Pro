@@ -127,7 +127,6 @@ a{
 #home .home-txt{
     width: 47%;
     float: right;
-    vertical-align: middle;
     padding: 15px 5px;
 }
 
@@ -145,7 +144,7 @@ a{
     margin: 25px 0;
     color: #333333;
     font-size: 48px;
-    font-family: 700;
+    font-weight: 700;
 
 }
 
